@@ -1,4 +1,0 @@
-{
-    "unittestbot.paths.sourceDirectories": ".",
-    "sarif-viewer.connectToGithubCodeScanning": "off"
-}
